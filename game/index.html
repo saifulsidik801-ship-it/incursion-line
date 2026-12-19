@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INCURSION LINE — rescue flight under two colliding planets</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="hud-top">
+      <div class="chip" id="chip-sortie">SORTIE 1 · FIRST LIGHT OVER SAFFRON</div>
+      <div class="chip warn" id="chip-gravity">GRAVITY TILT 0.0°</div>
+      <div class="chip" id="chip-timer">T-04:00</div>
+      <div class="chip" id="chip-score">SALVAGE 0</div>
+    </div>
+    <div id="tape-left" class="tape"></div>
+    <div id="tape-right" class="tape"></div>
+    <div id="compass"></div>
+    <div id="objective"></div>
+    <div id="warn" class="hidden"></div>
+    <div id="panel">
+      <div class="gauge"><span>ALT</span><b id="g-alt">0</b><i>m</i></div>
+      <div class="gauge"><span>SPD</span><b id="g-spd">0</b><i>kt</i></div>
+      <div class="gauge"><span>HDG</span><b id="g-hdg">000°</b><i></i></div>
+      <div class="gauge"><span>VSI</span><b id="g-vsi">0</b><i>m/s</i></div>
+      <div class="gauge"><span>THR</span><b id="g-thr">0%</b><i></i></div>
+      <div class="gauge"><span>FUEL</span><b id="g-fuel">100</b><i>%</i></div>
+      <div class="gauge"><span>RINGS</span><b id="g-rings">0/3</b><i></i></div>
+      <div id="damage">
+        <div class="dmg-title">AIRFRAME</div>
+        <div class="dmg-row"><span>L WING</span><div class="bar"><i id="d-lw"></i></div></div>
+        <div class="dmg-row"><span>R WING</span><div class="bar"><i id="d-rw"></i></div></div>
+        <div class="dmg-row"><span>ENGINE</span><div class="bar"><i id="d-en"></i></div></div>
+        <div class="dmg-row"><span>TAIL</span><div class="bar"><i id="d-ta"></i></div></div>
+        <div class="dmg-row"><span>HULL</span><div class="bar"><i id="d-hu"></i></div></div>
+      </div>
+      <canvas id="minimap" width="150" height="150"></canvas>
+    </div>
+    <div id="keys">W/S pitch · A/D roll · SHIFT throttle · mouse steer · C cockpit · G gear · B brake · P pause</div>
+  </div>
+
+  <div id="menu"></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/world.js"></script>
+<script src="js/render.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
